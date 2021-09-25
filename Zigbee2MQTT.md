@@ -1,0 +1,1 @@
+[Node not starting fix](https://stackoverflow.com/questions/60372618/nodejs-listen-eacces-permission-denied-0-0-0-080)
